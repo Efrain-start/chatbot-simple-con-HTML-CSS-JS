@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chatbot Simple</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="page">
+      <section class="chatbot" aria-label="Chatbot simple">
+        <header class="chatbot__header">
+          <div class="chatbot__title">
+            <span class="dot"></span>
+            <h1>Chatbot</h1>
+          </div>
+          <p class="chatbot__subtitle">Responde preguntas predefinidas</p>
+        </header>
+
+        <div id="messages" class="chatbot__messages" aria-live="polite"></div>
+
+        <form id="chatForm" class="chatbot__inputArea" autocomplete="off">
+          <label class="sr-only" for="userInput">Escribe un mensaje</label>
+          <input
+            id="userInput"
+            type="text"
+            placeholder="Escribe: hola, cómo estás, qué puedes hacer…"
+            maxlength="120"
+          />
+          <button id="sendBtn" type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
